@@ -1,1 +1,39 @@
-Welcome to the AxiomCulinary-docs wiki!
+# AxiomCulinary documentation
+
+Grow ingredients, prepare them at physical workstations and serve food whose quality reflects the cooking process. AxiomCulinary is part of the **Axiom** suite.
+
+This wiki covers **0.12.0-SNAPSHOT** for **Paper 26.3 and Java 25**. The default catalog has **13 crops, 32 stations and 69 processing recipes**. Menus, built-in station models and crop models work without a client mod or resource pack.
+
+## Start here
+
+1. [Install the plugin](Installation).
+2. [Grow and cook your first meal](Quick-Start).
+3. [Use the menus](Menus) and check [commands and permissions](Commands-and-Permissions).
+4. [Organize your configuration](Configuration).
+
+## For players
+
+| Guide | What you can do |
+| --- | --- |
+| [Farming and watering](Farming-and-Watering) | Plant, irrigate, fertilize and harvest |
+| [Crop catalog](Crop-Catalog) | Check seeds, growth times, yields and supports |
+| [Stations](Stations) | Prepare food, manage heat and change the floor underneath |
+| [Recipes](Recipes) | Follow ingredients, tools and timed steps |
+| [Recipe catalog](Recipe-Catalog) | Look up all 69 default processing recipes |
+| [Cooking quality](Cooking-Quality) | Play the timing minigame and improve meals |
+| [Food and drinks](Food-and-Drinks) | Make juices, wine, beer, tea and meals |
+
+## For server owners
+
+| Guide | Purpose |
+| --- | --- |
+| [Configuration](Configuration) | One file per station or crop, grouped food and drink definitions |
+| [Models and providers](Models-and-Providers) | Built-in models, Base64 item heads, Nexo and CraftEngine |
+| [Protection](Protection) | Ownership, WorldGuard and other claim systems |
+| [Updates and backups](Updates-and-Backups) | Convert older catalogs and preserve world state |
+| [Compatibility](Compatibility) | Tested builds and current limits |
+| [Troubleshooting](Troubleshooting) | Diagnose missing items, refused reloads and stalled recipes |
+
+This is a development snapshot. This public repository provides documentation; plugin source and JAR files are not distributed here. Use the plugin build supplied by the maintainer.
+
+[Documentation home](Home)
